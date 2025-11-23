@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512128475300",
+    "project_id": "unit-11-la-calorie-tracker",
+    "storage_bucket": "unit-11-la-calorie-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512128475300:android:f93be5309cb92e7ffc8631",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoKtqcirvXKvSBYqUTNtVtyA3od8ZXm5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
